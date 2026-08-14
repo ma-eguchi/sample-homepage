@@ -1,0 +1,5 @@
+# デモ公開中は各ページの <meta name="robots" content="noindex"> で検索除外しています。
+# 実運用に切り替える際は、各HTMLの noindex 行を削除してください。
+User-agent: *
+Allow: /
+Sitemap: https://kashiwa-mirai-law.pages.dev/sitemap.xml
